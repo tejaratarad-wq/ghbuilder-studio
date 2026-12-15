@@ -9,7 +9,7 @@
   "repoConfigMode": "in_repo",
   "url": "",
   "html": "",
-  "outputFormat": "apk",
+  "outputFormat": "both",
   "buildVariant": "debug",
   "permissions": {
     "internet": true,
@@ -42,7 +42,7 @@
   "iconPadding": 10,
   "iconShape": "squircle",
   "isDraft": false,
-  "updatedAt": "2026-12-15T20:59:33.820Z",
+  "updatedAt": "2026-12-15T21:07:37.087Z",
   "repo": "tejaratarad-wq/ghbuilder-studio",
   "branch": "main",
   "folder": "",
@@ -61,10 +61,10 @@
   "tagline": "",
   "privacyEmail": "",
   "useRepoConfig": true,
-  "signingMode": "auto",
-  "keyAlias": "",
+  "signingMode": "custom",
+  "keyAlias": "ghbuilder_key",
   "hasSavedKey": true,
-  "lastSyncedCommitSha": "c6846cb11d2bde9f4a64b0c82bc607b323d3a875",
-  "lastBuildId": "c4bf5d59-7c23-4910-afff-da2f1c7b4beb",
-  "runLabel": "com.ghbuilder.afrand_games-v1-c4bf5d"
+  "lastSyncedCommitSha": "82c4f87c98f93e76a6f0c7d7e9ae5abaac59186a",
+  "lastBuildId": "fc8ce404-c4dc-4858-abd6-d7b63daefe11",
+  "runLabel": "com.ghbuilder.afrand_games-v1-fc8ce4"
 }
